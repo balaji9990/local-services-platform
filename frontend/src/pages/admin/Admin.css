@@ -1,0 +1,336 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 32px;
+    background-color: #1a73e8;
+    color: white;
+}
+
+.nav-brand {
+    color: white;
+    font-size: 22px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.nav-user {
+    color: white;
+    font-weight: 600;
+}
+
+.nav-btn {
+    padding: 8px 16px;
+    background-color: rgba(255,255,255,0.2);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.nav-btn:hover {
+    background-color: rgba(255,255,255,0.3);
+}
+
+.nav-btn.logout {
+    background-color: #ea4335;
+}
+
+.admin-container {
+    padding: 24px 32px;
+}
+
+.admin-container h2 {
+    font-size: 24px;
+    margin-bottom: 24px;
+    color: #333;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-bottom: 32px;
+}
+
+.stat-card {
+    background: white;
+    padding: 24px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    text-align: center;
+    border-left: 4px solid #1a73e8;
+}
+
+.stat-card.confirmed { border-left-color: #34a853; }
+.stat-card.cancelled { border-left-color: #ea4335; }
+.stat-card.earnings { border-left-color: #f9ab00; }
+
+.stat-card h3 {
+    font-size: 32px;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.stat-card p {
+    color: #666;
+    font-size: 14px;
+}
+
+.recent-section {
+    background: white;
+    padding: 24px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    margin-bottom: 24px;
+}
+
+.recent-section h3 {
+    font-size: 18px;
+    margin-bottom: 16px;
+    color: #333;
+}
+
+.pending-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid #f0f2f5;
+}
+
+.pending-item h4 {
+    font-size: 15px;
+    color: #333;
+    margin-bottom: 4px;
+}
+
+.pending-item p {
+    font-size: 13px;
+    color: #666;
+}
+
+.view-all-btn {
+    margin-top: 16px;
+    padding: 10px 24px;
+    background-color: #1a73e8;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.view-all-btn:hover {
+    background-color: #1557b0;
+}
+
+/* Manage pages */
+.manage-container {
+    padding: 24px 32px;
+}
+
+.manage-container h2 {
+    font-size: 24px;
+    margin-bottom: 24px;
+    color: #333;
+}
+
+.provider-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    margin-bottom: 16px;
+}
+
+.provider-card h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.provider-card p {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.card-actions {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-top: 12px;
+}
+
+.approve-btn {
+    padding: 8px 16px;
+    background-color: #34a853;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.reject-btn {
+    padding: 8px 16px;
+    background-color: #ea4335;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.suspend-btn {
+    padding: 8px 16px;
+    background-color: #f9ab00;
+    color: #333;
+    border: none;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.status-badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.status-PENDING { background-color: #fff3e0; color: #e65100; }
+.status-APPROVED { background-color: #e8f5e9; color: #2e7d32; }
+.status-REJECTED { background-color: #ffebee; color: #b71c1c; }
+.status-CONFIRMED { background-color: #e8f5e9; color: #2e7d32; }
+.status-IN_PROGRESS { background-color: #e3f2fd; color: #1565c0; }
+.status-COMPLETED { background-color: #e8f5e9; color: #1b5e20; }
+.status-CANCELLED { background-color: #ffebee; color: #b71c1c; }
+
+.booking-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    margin-bottom: 16px;
+}
+
+.booking-card h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.booking-card p {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.earnings-container {
+    padding: 24px 32px;
+}
+
+.earnings-container h2 {
+    font-size: 24px;
+    margin-bottom: 24px;
+    color: #333;
+}
+
+.earnings-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-bottom: 32px;
+}
+
+.earnings-card {
+    background: white;
+    padding: 24px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.earnings-card h3 {
+    font-size: 32px;
+    color: #1a73e8;
+    margin-bottom: 8px;
+}
+
+.earnings-card p {
+    color: #666;
+    font-size: 14px;
+}
+
+/* Loading */
+.loading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-size: 18px;
+    color: #666;
+}
+
+.empty-text {
+    color: #666;
+    text-align: center;
+    padding: 20px;
+}
+
+.success-message {
+    background-color: #e6f4ea;
+    color: #137333;
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 16px;
+    font-size: 14px;
+}
+
+.error-message {
+    background-color: #fdecea;
+    color: #d93025;
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 16px;
+    font-size: 14px;
+}
+
+.inline-form {
+    margin-top: 12px;
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.inline-form input,
+.inline-form textarea {
+    padding: 8px 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 14px;
+    flex: 1;
+    min-width: 150px;
+}
+
+.filter-bar {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+}
+
+.filter-bar select {
+    padding: 10px 14px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 14px;
+}

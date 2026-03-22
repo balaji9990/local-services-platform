@@ -1,0 +1,340 @@
+/* Navbar - reuse same style */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 32px;
+    background-color: white;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.nav-brand {
+    color: #1a73e8;
+    font-size: 22px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.nav-user {
+    color: #333;
+    font-weight: 600;
+}
+
+.nav-btn {
+    padding: 8px 16px;
+    background-color: #1a73e8;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.nav-btn:hover {
+    background-color: #1557b0;
+}
+
+.nav-btn.logout {
+    background-color: #ea4335;
+}
+
+/* Dashboard */
+.dashboard-container {
+    padding: 24px 32px;
+}
+
+.dashboard-container h2 {
+    font-size: 24px;
+    margin-bottom: 24px;
+    color: #333;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-bottom: 32px;
+}
+
+.stat-card {
+    background: white;
+    padding: 24px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    text-align: center;
+    border-left: 4px solid #1a73e8;
+}
+
+.stat-card.pending {
+    border-left-color: #f9ab00;
+}
+
+.stat-card.confirmed {
+    border-left-color: #34a853;
+}
+
+.stat-card.completed {
+    border-left-color: #1a73e8;
+}
+
+.stat-card h3 {
+    font-size: 36px;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.stat-card p {
+    color: #666;
+    font-size: 14px;
+}
+
+/* Recent bookings */
+.recent-section {
+    background: white;
+    padding: 24px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.recent-section h3 {
+    font-size: 18px;
+    margin-bottom: 16px;
+    color: #333;
+}
+
+.booking-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid #f0f2f5;
+}
+
+.booking-item h4 {
+    font-size: 15px;
+    color: #333;
+    margin-bottom: 4px;
+}
+
+.booking-item p {
+    font-size: 13px;
+    color: #666;
+}
+
+.view-all-btn {
+    margin-top: 16px;
+    padding: 10px 24px;
+    background-color: #1a73e8;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.view-all-btn:hover {
+    background-color: #1557b0;
+}
+
+/* Status badges */
+.status-badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.status-PENDING { background-color: #fff3e0; color: #e65100; }
+.status-CONFIRMED { background-color: #e8f5e9; color: #2e7d32; }
+.status-IN_PROGRESS { background-color: #e3f2fd; color: #1565c0; }
+.status-ON_HOLD { background-color: #fce4ec; color: #880e4f; }
+.status-COMPLETED { background-color: #e8f5e9; color: #1b5e20; }
+.status-CANCELLED { background-color: #ffebee; color: #b71c1c; }
+
+/* Provider bookings */
+.provider-bookings-container {
+    padding: 24px 32px;
+}
+
+.provider-bookings-container h2 {
+    font-size: 24px;
+    margin-bottom: 24px;
+    color: #333;
+}
+
+.booking-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    margin-bottom: 16px;
+}
+
+.booking-card h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.booking-card p {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.booking-actions {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-top: 12px;
+}
+
+.action-btn {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    color: white;
+}
+
+.action-btn.accept { background-color: #34a853; }
+.action-btn.start { background-color: #1a73e8; }
+.action-btn.cancel { background-color: #ea4335; }
+.action-btn.hold { background-color: #fbbc04; color: #333; }
+.action-btn.resume { background-color: #1a73e8; }
+
+/* Profile */
+.profile-container {
+    padding: 24px 32px;
+    max-width: 600px;
+}
+
+.profile-container h2 {
+    font-size: 24px;
+    margin-bottom: 24px;
+    color: #333;
+}
+
+.profile-form {
+    background: white;
+    padding: 24px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #333;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #1a73e8;
+    outline: none;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #1a73e8;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    margin-top: 8px;
+}
+
+.submit-btn:hover {
+    background-color: #1557b0;
+}
+
+.submit-btn:disabled {
+    background-color: #aaa;
+}
+
+/* Loading */
+.loading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-size: 18px;
+    color: #666;
+}
+
+.empty-text {
+    color: #666;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Success and error messages */
+.success-message {
+    background-color: #e6f4ea;
+    color: #137333;
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 16px;
+    font-size: 14px;
+}
+
+.error-message {
+    background-color: #fdecea;
+    color: #d93025;
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 16px;
+    font-size: 14px;
+}
+
+/* Inline form */
+.inline-form {
+    margin-top: 12px;
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.inline-form input {
+    padding: 8px 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 14px;
+    flex: 1;
+    min-width: 150px;
+}
+
+.profile-view p {
+    padding: 8px 0;
+    border-bottom: 1px solid #f0f2f5;
+    font-size: 15px;
+    color: #333;
+}
+
+.profile-view p strong {
+    color: #1a73e8;
+    margin-right: 8px;
+}
